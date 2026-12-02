@@ -3,7 +3,7 @@
 돌아가신 날짜로 사망신고·안심상속·상속포기·상속세·취득세·자동차 이전·보험금·유족연금 마감일을 계산하는 정적 웹앱.
 
 - 주소: https://chakeun.gudwnslaaa.workers.dev
-- 배포: Cloudflare Workers 정적 자산(스크립트 없음). `npx wrangler deploy`
+- 배포: Cloudflare Workers 정적 자산(스크립트 없음). main에 푸시하면 Workers Builds가 자동 배포 (수동: `npx wrangler deploy`)
 - 구조
   - `index.html` 계산기(모든 기능이 이 파일 하나)
   - `guide/<주제>/index.html` 가이드 글 6편, `guide/index.html` 목록
