@@ -25,6 +25,7 @@
 <!-- <meta name="google-site-verification" content="구글_인증코드"> -->
 <!-- <meta name="naver-site-verification" content="네이버_인증코드"> -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"차근차근 장례 후 할 일","url":"https://chakeun.gudwnslaaa.workers.dev/","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"description":"돌아가신 날짜로 사망신고·상속·세금·연금 마감일을 계산해 주는 무료 도구"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"사망신고는 언제까지 해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"사망 사실을 안 날부터 1개월 이내에 해야 합니다(가족관계의 등록 등에 관한 법률 제84조). 정당한 사유 없이 기간 안에 신고하지 않으면 5만 원 이하의 과태료가 부과될 수 있습니다."}},{"@type":"Question","name":"안심상속 원스톱서비스는 언제까지 신청할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"사망일이 속한 달의 말일부터 1년 이내에 신청할 수 있습니다. 주민센터(시·구청, 읍·면·동)에 방문하거나 정부24에서 신청하며, 온라인 신청은 제1·2순위 상속인만 할 수 있습니다."}},{"@type":"Question","name":"상속포기나 한정승인 기한은 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"상속개시 있음을 안 날부터 3개월 안에 고인의 마지막 주소지를 관할하는 가정법원에 신고합니다(민법 제1019조). 3월 14일에 알았다면 6월 14일까지이며, 기간 안에 한정승인이나 포기를 하지 않으면 단순승인으로 봅니다."}},{"@type":"Question","name":"상속세와 상속 부동산 취득세 신고기한은 언제인가요?","acceptedAnswer":{"@type":"Answer","text":"둘 다 상속개시일이 속하는 달의 말일부터 6개월 이내입니다(상속세 및 증여세법 제67조, 지방세법 제20조). 고인이나 상속인이 외국에 주소를 둔 경우에는 9개월입니다. 상속세는 기한 안에 신고하면 신고세액공제 3%를 받고, 신고하지 않으면 무신고가산세 20%가 붙습니다."}},{"@type":"Question","name":"사망보험금과 국민연금 유족연금은 언제까지 청구해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"사망보험금 청구권은 3년(상법 제662조), 국민연금 유족연금과 사망일시금은 받을 권리가 생긴 때부터 5년(국민연금법 제115조) 안에 청구하지 않으면 소멸시효가 완성됩니다."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -158,6 +159,37 @@ textarea{width:100%;min-height:150px;margin-top:10px;font:14px/1.5 "Noto Sans KR
  .dn{order:3;width:100%;margin-top:-10px;padding-bottom:8px}
  .ob label.dn{order:0;margin-top:0;padding-bottom:0}
 }
+.tools2 .later{flex:1 1 calc(50% - 4px);padding:0 12px}
+#printv{display:none}
+@media print{
+ @page{size:A4;margin:12mm}
+ :root{color-scheme:light}
+ html,body{background:#fff!important;color:#000!important;font-size:16px!important}
+ #app,.toast,.seo,.sitefoot{display:none!important}
+ #printv{display:block!important;font:10pt/1.35 "Noto Sans KR",sans-serif;color:#000}
+ #printv h1{font:700 16pt "Gowun Batang",serif;margin:0 0 1mm}
+ #printv .meta{margin:0 0 3mm;font-size:9pt}
+ #printv h2{font:700 11.5pt "Gowun Batang",serif;margin:3.5mm 0 1mm;padding-bottom:.8mm;border-bottom:1.2px solid #000}
+ #printv h2 small{font:400 8.5pt "Noto Sans KR",sans-serif;margin-left:2mm}
+ #printv table{width:100%;border-collapse:collapse}
+ #printv td{padding:1mm 1.5mm;border-bottom:.5px solid #bbb;vertical-align:top}
+ #printv td.b{width:6mm;font-size:12pt;line-height:1}
+ #printv td.d{width:34mm;white-space:nowrap}
+ #printv td.p{width:34mm}
+ #printv tr{break-inside:avoid}
+ #printv .pn{margin-top:3mm;font-size:8pt;color:#444}
+}
+/* static intro (visible without JS) */
+.seo{background:var(--paper);border-top:1px solid var(--line);padding:34px 0 30px}
+.seo .wrap{max-width:760px}
+.seo h2{font-size:clamp(22px,4vw,28px);margin:0 0 14px}
+.seo h3{font-size:1.15rem;margin:26px 0 10px}
+.seo p{margin:0 0 12px;max-width:68ch}
+.seo ul.dl2{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.seo ul.dl2 li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:10px 12px;border-radius:12px;background:var(--soft)}
+.seo ul.dl2 b{white-space:nowrap;color:var(--goldink)}
+.seo ul.gl{padding-left:1.2em;margin:0}
+.seo ul.gl li{margin:4px 0}
 /* illustrations */
 .obimg{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin:0 0 22px;background:#273431}
 .doneimg{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;border-radius:14px;margin:0 0 18px;background:var(--soft)}
@@ -174,6 +206,36 @@ textarea{width:100%;min-height:150px;margin-top:10px;font:14px/1.5 "Noto Sans KR
 <body>
 <div id="app"></div>
 <div class="toast" id="toast"></div>
+<div id="printv" aria-hidden="true"></div>
+<section class="seo" aria-labelledby="seo-h"><div class="wrap">
+<h2 id="seo-h">돌아가신 날짜로 장례 후 할 일과 마감일을 정리해 드려요</h2>
+<p>가족을 떠나보낸 뒤에는 사망신고, 재산 조회, 상속 결정, 세금 신고, 명의 정리처럼 기한이 있는 일이 한꺼번에 찾아옵니다. 차근차근은 돌아가신 날짜와 몇 가지 질문에 대한 답으로 이 일들의 마감일을 계산하고, 오늘 먼저 할 일 하나부터 보여 드립니다.</p>
+<p>고인 명의의 집이나 땅, 자동차, 보험, 국민연금이 있었는지, 빚이 있었는지에 따라 해당하는 일만 목록에 남깁니다. 잘 모르는 항목은 "잘 몰라요"로 답하면 안심상속 원스톱서비스로 확인할 수 있게 목록에 넣어 둡니다.</p>
+<p>할 일은 마감순 전체 일정, 한 번에 처리할 수 있는 갈 곳별 묶음, 챙길 서류 목록으로 볼 수 있습니다. 마감일을 휴대폰 캘린더에 넣거나, 형제·가족과 같은 목록을 공유하거나, 한 장짜리 체크리스트로 인쇄할 수도 있습니다.</p>
+<p>입력한 내용은 이용하는 기기에만 저장되고 서버로 보내지 않습니다. 기한과 금액은 정부 기관과 법령 안내를 확인해 정리한 일반 안내이며, 돈이 걸린 결정은 해당 기관이나 전문가에게 꼭 확인하세요.</p>
+<h3>주요 기한 한눈에 보기</h3>
+<ul class="dl2">
+<li><span>사망신고 — 사망 사실을 안 날부터</span><b>1개월</b></li>
+<li><span>안심상속 원스톱서비스 — 사망한 달 말일부터</span><b>1년</b></li>
+<li><span>상속포기·한정승인 — 상속개시를 안 날부터</span><b>3개월</b></li>
+<li><span>상속세·상속 취득세·자동차 이전등록 — 사망한 달 말일부터</span><b>6개월</b></li>
+<li><span>사망보험금 청구</span><b>3년</b></li>
+<li><span>국민연금 유족연금·사망일시금 청구</span><b>5년</b></li>
+</ul>
+<h3>자세히 알아보기</h3>
+<ul class="gl">
+<li><a href="/guide/death-report/">사망신고 기한과 준비물</a></li>
+<li><a href="/guide/safe-inheritance/">안심상속 원스톱서비스 신청 방법</a></li>
+<li><a href="/guide/renounce-inheritance/">상속포기·한정승인 3개월 기한 계산법</a></li>
+<li><a href="/guide/inheritance-tax-deadline/">상속세 신고기한 계산법</a></li>
+<li><a href="/guide/car-inheritance/">자동차 상속 이전등록 기한과 과태료</a></li>
+<li><a href="/guide/insurance-pension/">사망보험금·유족연금 청구 기한</a></li>
+<li><a href="/guide/find-bank-accounts/">부모님 사망 후 은행 계좌·예금 찾는 법</a></li>
+<li><a href="/guide/funeral-support/">장례비 지원 제도 정리</a></li>
+<li><a href="/guide/heirs-order/">상속 순위와 상속인 확인하는 법</a></li>
+<li><a href="/guide/belongings/">유품정리, 언제 어떻게 할까</a></li>
+</ul>
+</div></section>
 <footer class="sitefoot"><div class="wrap">
 <h2>장례 후 할 일 가이드</h2>
 <ul>
@@ -183,6 +245,10 @@ textarea{width:100%;min-height:150px;margin-top:10px;font:14px/1.5 "Noto Sans KR
 <li><a href="/guide/inheritance-tax-deadline/">상속세 신고기한 계산법</a></li>
 <li><a href="/guide/car-inheritance/">자동차 상속 이전등록 기한과 과태료</a></li>
 <li><a href="/guide/insurance-pension/">사망보험금·유족연금 청구 기한</a></li>
+<li><a href="/guide/find-bank-accounts/">부모님 사망 후 은행 계좌·예금 찾는 법</a></li>
+<li><a href="/guide/funeral-support/">장례비 지원 제도 정리</a></li>
+<li><a href="/guide/heirs-order/">상속 순위와 상속인 확인하는 법</a></li>
+<li><a href="/guide/belongings/">유품정리, 언제 어떻게 할까</a></li>
 </ul>
 <p><a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a> · 문의 <a href="mailto:gudwnslaaa@naver.com">gudwnslaaa@naver.com</a></p>
 <p>일반 안내이며 법률·세무 자문이 아닙니다. 입력한 내용은 이 기기에만 저장돼요.</p>
@@ -209,8 +275,8 @@ const LK={gov:['정부24 안심상속','https://www.gov.kr/portal/onestopSvc/saf
 const IT=[
  {id:'cert',st:0,soft:0,pl:'hosp',t:'사망진단서 넉넉히 받기',why:'거의 모든 절차에 쓰이니 처음에 여러 장 받아 두면 병원에 다시 가지 않아도 돼요.',how:['병원 원무과에 사망진단서를 요청해요','사망신고, 화장, 보험, 통신사 등 쓸 곳을 세어 넉넉히 받아요','원본을 요구하는 곳이 있으니 봉투에 따로 보관해요'],docs:[]},
  {id:'crem',st:0,due:['c'],pl:'hosp',t:'장례식장·화장장 예약',why:'화장은 법으로 사망 후 24시간이 지나야 할 수 있어요. 발인 날짜를 이 기준으로 잡으세요.',how:['장례식장을 정해요 (고인이 상조에 들었는지 통장 자동이체도 확인)','화장장은 e하늘에서 예약해요. 장례식장이 대신 도와주는 경우가 많아요','부고 문자에 링크를 넣거나, 받은 링크를 누르지 마세요 (사칭 피해 주의)'],docs:['dcert','juso'],ln:['sky']},
- {id:'death',st:1,due:['m',1],pl:'dong',t:'사망신고',why:'돌아가신 사실을 안 날부터 1개월 안에 해야 하고, 늦으면 5만 원 이하 과태료가 나올 수 있어요. 수수료는 없어요.',how:['주민센터(또는 시·구청, 읍·면사무소)에 가요','사망신고서를 쓰고 사망진단서를 내요','같은 창구에서 "안심상속도 같이 신청할게요"라고 말해요'],docs:['dcert','id'],ph:[['정부24 콜센터','1588-2188']]},
- {id:'safe',st:1,due:['e',12],soft:7,pl:'dong',t:'안심상속으로 재산·빚 한 번에 조회',why:'예금, 대출, 보험, 토지, 자동차, 세금, 연금을 한꺼번에 조회해요. 기한은 1년이지만 빚 여부를 3개월 안에 판단해야 하니 사망신고 때 바로 신청하세요.',how:['신청서의 조회 항목을 모두 선택해요','접수증을 받아 두세요','7~20일쯤 뒤 문자·온라인으로 결과를 확인해요 (자동차·건축물은 당일)'],docs:['id'],ph:[['행정안전부 콜센터','02-2100-3399']],ln:['gov'],w:'조회만으로는 상속을 받겠다는 뜻이 되지 않아요. 개인 간 빚은 나오지 않으니 차용증·통장 내역도 살펴보세요.'},
+ {id:'death',st:1,due:['m',1],soft:7,pl:'dong',t:'사망신고',why:'돌아가신 사실을 안 날부터 1개월 안에 해야 하고, 늦으면 5만 원 이하 과태료가 나올 수 있어요. 수수료는 없어요.',how:['주민센터(또는 시·구청, 읍·면사무소)에 가요','사망신고서를 쓰고 사망진단서를 내요','같은 창구에서 "안심상속도 같이 신청할게요"라고 말해요'],docs:['dcert','id'],ph:[['정부24 콜센터','1588-2188']]},
+ {id:'safe',st:1,due:['e',12],soft:8,pl:'dong',t:'안심상속으로 재산·빚 한 번에 조회',why:'예금, 대출, 보험, 토지, 자동차, 세금, 연금을 한꺼번에 조회해요. 기한은 1년이지만 빚 여부를 3개월 안에 판단해야 하니 사망신고하러 갈 때 같이 신청하세요.',how:['신청서의 조회 항목을 모두 선택해요','접수증을 받아 두세요','7~20일쯤 뒤 문자·온라인으로 결과를 확인해요 (자동차·건축물은 당일)'],docs:['id'],ph:[['행정안전부 콜센터','02-2100-3399']],ln:['gov'],w:'조회만으로는 상속을 받겠다는 뜻이 되지 않아요. 개인 간 빚은 나오지 않으니 차용증·통장 내역도 살펴보세요.'},
  {id:'phone',st:1,soft:14,pl:'telco',t:'고인 휴대폰 해지 또는 명의변경',why:'번호가 필요 없으면 해지, 가족이 계속 쓸 번호면 명의변경을 상담해요.',how:['114에 전화해 "명의자 사망 해지"에 필요한 서류를 먼저 물어봐요','가족 계좌로 요금이 자동이체되고 있다면 먼저 바꿔요','대리점·직영점에 서류를 들고 가요'],docs:['dcert','fam','id'],ph:[['통신사 고객센터','114']],w:'상속포기를 고민 중이라면 고인 요금·할부금을 가족이 대신 내기 전에 먼저 확인하세요.'},
  {id:'basicb',st:1,c:'basic',soft:20,pl:'dong',t:'장제급여 신청',why:'고인이 생계·의료·주거급여 수급자였다면 장례를 치른 가족이 1구당 80만 원(2026년)을 받을 수 있어요.',how:['사망신고하러 갈 때 주민센터에 같이 물어봐요'],docs:['dcert','id']},
  {id:'giveup',st:2,c:'debt',due:['m',3],pl:'court',t:'상속포기 또는 한정승인 결정',why:'상속인이 된 걸 안 날부터 3개월이 지나면 빚까지 모두 받는 것(단순승인)으로 봐요.',how:['안심상속 결과로 재산과 빚을 비교해요','아래에서 우리 집 상황을 골라 보세요','신청은 고인 마지막 주소지 관할 가정법원에 해요 (전자소송 가능)'],docs:['basic','fam','id'],ln:['ecfs'],decide:1,w:'결정하기 전에 고인 재산을 팔거나 쓰면 상속을 받은 것으로 볼 수 있어요. 미성년 자녀가 있으면 특별대리인 선임이 먼저 필요해 더 서둘러야 해요.'},
@@ -248,6 +314,56 @@ function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';cl
 function copy(txt,okMsg,fb){try{navigator.clipboard.writeText(txt).then(()=>toast(okMsg),()=>fallback(txt,fb))}catch(e){fallback(txt,fb)}}
 function fallback(txt,fb){const t=fb&&$(fb);if(t){t.value=txt;t.style.display='block';t.select()}toast('아래 글을 길게 눌러 복사해 주세요')}
 document.documentElement.classList.toggle('big',!!S.big);
+/* ---------- calendar (.ics) ---------- */
+const ymd=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
+const icsEsc=t=>String(t).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n');
+function fold(line){const enc=new TextEncoder();let out='',cur='',len=0;for(const ch of line){const b=enc.encode(ch).length;if(len+b>(out?74:75)){out+=cur+'\r\n ';cur='';len=0}cur+=ch;len+=b}return out+cur}
+function ics(){
+ const items=list().filter(i=>!S.done[i.id]&&i.d&&i.due[0]!=='c'&&diff(i.d)>=0).sort((a,b)=>a.d-b.d);
+ if(!items.length)return null;
+ const stamp=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');
+ const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//chakeun//deadlines//KO','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:장례 후 할 일 마감일'];
+ items.forEach(i=>{L.push('BEGIN:VEVENT','UID:'+i.id+'-'+S.date+'@chakeun.gudwnslaaa.workers.dev','DTSTAMP:'+stamp,'DTSTART;VALUE=DATE:'+ymd(i.d),'DTEND;VALUE=DATE:'+ymd(new Date(i.d.getFullYear(),i.d.getMonth(),i.d.getDate()+1)),
+  'SUMMARY:'+icsEsc('[마감] '+i.t),'DESCRIPTION:'+icsEsc('갈 곳: '+PL[i.pl].n+'\n'+i.why+'\n\n차근차근 https://chakeun.gudwnslaaa.workers.dev/'),'TRANSP:TRANSPARENT',
+  'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icsEsc('3일 뒤 마감: '+i.t),'TRIGGER:-P2DT15H','END:VALARM',
+  'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icsEsc('오늘 마감: '+i.t),'TRIGGER:PT9H','END:VALARM','END:VEVENT')});
+ L.push('END:VCALENDAR');return L.map(fold).join('\r\n')+'\r\n';
+}
+function dlIcs(){
+ const t=ics();if(!t){toast('캘린더에 넣을 남은 마감일이 없어요');return}
+ const ios=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ if(ios){location.href='data:text/calendar;charset=utf-8,'+encodeURIComponent(t);return}
+ const url=URL.createObjectURL(new Blob([t],{type:'text/calendar;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download='chakeun-deadlines.ics';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+ toast('받은 파일을 열면 캘린더에 추가돼요');
+}
+/* ---------- family share link ---------- */
+const b64e=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const b64d=t=>JSON.parse(decodeURIComponent(escape(atob(t.replace(/-/g,'+').replace(/_/g,'/')))));
+const shareUrl=()=>location.origin+location.pathname+'#share='+b64e({v:1,d:S.date,a:S.a});
+async function shareFam(){
+ const url=shareUrl(),text='돌아가신 날 기준으로 장례 후 할 일과 마감일을 정리했어요. 같이 확인해 주세요.';
+ if(navigator.share){try{await navigator.share({title:'차근차근 장례 후 할 일',text,url});return}catch(e){if(e&&e.name==='AbortError')return}}
+ copy(url,'링크를 복사했어요. 가족에게 보내 주세요','#fb1');
+}
+function loadShare(){
+ const m=location.hash.match(/^#share=([A-Za-z0-9_-]{4,2000})$/);if(!m)return false;
+ history.replaceState(null,'',location.pathname+location.search);
+ try{
+  const o=b64d(m[1]);if(!/^\d{4}-\d{2}-\d{2}$/.test(o.d)||isNaN(parse(o.d))||parse(o.d)>today)return false;
+  const ok=[...Q,...Q2].map(q=>q[0]),a={};Object.entries(o.a||{}).forEach(([k,v])=>{if(ok.includes(k)&&['yes','no','unk'].includes(v))a[k]=v});
+  const same=S.date===o.d;
+  S={...S,ob:1,step:0,example:0,date:o.d,a,tab:'plan',...(same?{}:{done:{},docs:{},own:{},skip:{},dec:''})};
+  save();return true;
+ }catch(e){return false}
+}
+/* ---------- print checklist ---------- */
+function fillPrint(){
+ if(!S.ob||!S.date)return;const L=list(),fy=d=>d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일 ('+'일월화수목금토'[d.getDay()]+')';
+ $('#printv').innerHTML='<h1>장례 후 할 일 체크리스트</h1><p class="meta">돌아가신 날 '+fy(parse(S.date))+' · 출력한 날 '+fy(today)+'</p>'+ST.map((st,i)=>{const its=L.filter(x=>x.st===i);if(!its.length)return'';
+  return '<h2>'+st[0]+'<small>'+st[1]+'</small></h2><table>'+its.map(r=>'<tr><td class="b">'+(S.done[r.id]?'☑':'☐')+'</td><td><b>'+r.t+'</b>'+(S.own[r.id]?' · 담당 '+esc(S.own[r.id]):'')+'</td><td class="d">'+(r.d?fy(r.d)+(r.due[0]==='c'?' 이후':'까지'):'되도록 빨리')+'</td><td class="p">'+PL[r.pl].n+'</td></tr>').join('')+'</table>'}).join('')+'<p class="pn">차근차근 chakeun.gudwnslaaa.workers.dev · 일반 안내이며, 돈이 걸린 결정은 해당 기관이나 전문가에게 꼭 확인하세요.</p>';
+}
+window.addEventListener('beforeprint',fillPrint);
 /* ---------- onboarding ---------- */
 function ob(){
  const s=S.step,dots=[0,1,2].map(i=>`<i class="${i<=s?'on':''}"></i>`).join('');
@@ -297,7 +413,7 @@ function vPlan(){
  const L=list(),since=diff(parse(S.date))*-1;
  const cur=since<3?0:since<=30?1:since<=91?2:since<=183?3:since<=400?4:5;
  const n=L.filter(i=>S.done[i.id]).length;
- let h=`<p class="intro">${L.length}개 중 ${n}개 마쳤어요. 항목을 누르면 방법과 서류가 펼쳐져요.</p><div class="acts" style="margin:0 0 6px"><button class="later" id="share">가족 단톡방에 보낼 목록 복사</button></div><textarea id="fb1" readonly aria-label="복사할 목록"></textarea>`;
+ let h=`<p class="intro">${L.length}개 중 ${n}개 마쳤어요. 항목을 누르면 방법과 서류가 펼쳐져요.</p><div class="acts tools2" style="margin:0 0 6px"><button class="later" id="icsb">휴대폰 캘린더에 마감일 넣기</button><button class="later" id="famb">형제·가족과 같이 보기</button><button class="later" id="share">가족 단톡방에 보낼 목록 복사</button><button class="later" id="printb">인쇄용 체크리스트</button></div><textarea id="fb1" readonly aria-label="복사할 목록"></textarea>`;
  ST.forEach((st,i)=>{const its=L.filter(x=>x.st===i);if(!its.length)return;
   h+=`<div class="stage ${i===cur?'cur':''}"><h3>${st[0]}</h3><span>${st[1]}</span></div>`+its.map(r=>`<div class="row ${stOf(r)}" id="r-${r.id}"><input type="checkbox" class="ck" data-id="${r.id}" ${S.done[r.id]?'checked':''} aria-label="${esc(r.t)} 완료"><button class="rt" data-toggle="${r.id}" aria-expanded="false">${r.t}<span>${r.d?fmt(r.d)+(r.due[0]==='c'?' 이후':'까지'):'기한 없음'}${S.own[r.id]?' · 담당 '+esc(S.own[r.id]):''}</span></button><span class="pill ${S.done[r.id]?'ok':stOf(r)}">${S.done[r.id]?'완료':lab(r)}</span><div class="det"><p style="margin:0 0 10px">${r.why}</p>${detail(r)}<div class="owner"><label for="o-${r.id}">맡을 사람</label><input id="o-${r.id}" data-own="${r.id}" value="${esc(S.own[r.id]||'')}" placeholder="예: 둘째"></div></div></div>`).join('')});
  return h;
@@ -339,6 +455,9 @@ document.addEventListener('click',e=>{
  if(ds.doc){S.docs[ds.doc]=!S.docs[ds.doc];save();document.querySelectorAll(`[data-doc="${ds.doc}"]`).forEach(x=>x.classList.toggle('on',!!S.docs[ds.doc]));return}
  if(ds.dec){S.dec=ds.dec;save();const keep=window.scrollY;draw();window.scrollTo(0,keep);return}
  if(ds.copy){copy(ds.copy,ds.copy+' 복사했어요');return}
+ if(b.id==='icsb'){dlIcs();return}
+ if(b.id==='famb'){shareFam();return}
+ if(b.id==='printb'){fillPrint();window.print();return}
  if(b.id==='share'){copy(shareText(),'복사했어요. 단톡방에 붙여넣으세요','#fb1');return}
  if(b.id==='bigb'){S.big=S.big?0:1;document.documentElement.classList.toggle('big',!!S.big);save();draw();return}
  if(b.id==='redo'){S.ob=0;S.step=0;S.example=0;save();draw();return}
@@ -349,8 +468,12 @@ document.addEventListener('change',e=>{const t=e.target,ds=t.dataset;
  if(t.id==='d'){S.date=t.value;S.example=0;save()}
 });
 document.addEventListener('input',e=>{const o=e.target.dataset.own;if(o){S.own[o]=e.target.value;save()}});
+const fromShare=loadShare();
+window.addEventListener('hashchange',()=>{if(loadShare()){draw();window.scrollTo(0,0);toast('가족이 보낸 일정을 불러왔어요')}});
 draw();
+if(fromShare)setTimeout(()=>toast('가족이 보낸 일정을 불러왔어요. 체크 기록은 각자 기기에 따로 저장돼요'),200);
 }
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bfb1f6aa2291464fb31f5de8adc7d8cd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
