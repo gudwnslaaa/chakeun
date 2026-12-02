@@ -24,6 +24,7 @@ article h3{font-size:1.15rem;margin:24px 0 8px}
 article p,article li{max-width:68ch}
 article ul,article ol{padding-left:1.3em}
 article li{margin:4px 0}
+.cover{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;border-radius:14px;margin:0 0 20px;background:var(--soft)}
 .key{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:18px;align-items:center;margin:18px 0 6px;padding:16px;border-radius:16px;background:var(--soft)}
 .key .pg{border-radius:12px;overflow:hidden;background:#fff;color:#1c2322;text-align:center;box-shadow:0 1px 0 #d8dcda,0 6px 0 -2px #e9ecea}
 .key .pg i{display:block;font-style:normal;background:var(--ink2);color:#eef2f0;font-size:.85rem;padding:6px 0}

@@ -12,10 +12,11 @@
 <meta property="og:url" content="https://chakeun.gudwnslaaa.workers.dev/">
 <meta property="og:title" content="차근차근 장례 후 할 일 · 사망신고·상속 마감일 계산">
 <meta property="og:description" content="돌아가신 날짜만 넣으면 사망신고부터 상속세, 유족연금까지 마감일을 순서대로 알려 드려요.">
-<meta property="og:image" content="https://chakeun.gudwnslaaa.workers.dev/og-image.png">
+<meta property="og:image" content="https://chakeun.gudwnslaaa.workers.dev/og-image.webp">
+<meta property="og:image:type" content="image/webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="차근차근 장례 후 할 일 — 마감일을 순서대로">
+<meta property="og:image:alt" content="벽에 걸린 먹색 일력과 노란 국화 한 송이를 그린 수채화">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -155,7 +156,11 @@ textarea{width:100%;min-height:150px;margin-top:10px;font:14px/1.5 "Noto Sans KR
  .tab{border-bottom:0;border-top:3px solid transparent;min-height:60px}
  .tab.on{border-top-color:var(--gold)}
  .dn{order:3;width:100%;margin-top:-10px;padding-bottom:8px}
+ .ob label.dn{order:0;margin-top:0;padding-bottom:0}
 }
+/* illustrations */
+.obimg{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin:0 0 22px;background:#273431}
+.doneimg{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;border-radius:14px;margin:0 0 18px;background:var(--soft)}
 /* site footer (added for the hosted site) */
 .sitefoot{background:var(--ink2);color:#c3cdc9;font-size:.88rem;padding:26px 0 30px}
 .sitefoot h2{font-size:1rem;color:#eef2f0;margin:0 0 10px}
@@ -247,7 +252,7 @@ document.documentElement.classList.toggle('big',!!S.big);
 function ob(){
  const s=S.step,dots=[0,1,2].map(i=>`<i class="${i<=s?'on':''}"></i>`).join('');
  let body='';
- if(s===0)body=`<h1>언제 돌아가셨나요?</h1><p class="sub">날짜를 기준으로 사망신고, 상속, 세금 마감일을 계산해 드려요. 경황이 없으실 테니 천천히 하셔도 돼요.</p>
+ if(s===0)body=`<img class="obimg" src="/img/start.webp" width="1280" height="720" alt="빛바랜 벽에 걸린 먹색 일력과, 탁자 위 작은 항아리에 꽂힌 노란 국화 한 송이" fetchpriority="high"><h1>언제 돌아가셨나요?</h1><p class="sub">날짜를 기준으로 사망신고, 상속, 세금 마감일을 계산해 드려요. 경황이 없으실 테니 천천히 하셔도 돼요.</p>
  <label for="d" class="dn" style="display:block;margin-bottom:6px">돌아가신 날</label><input type="date" id="d" value="${S.date||iso(today)}" max="${iso(today)}">
  <button class="ex" id="example">먼저 예시로 둘러볼게요</button>`;
  if(s===1)body=`<h1>고인 명의로 이런 게 있었나요?</h1><p class="sub">모르면 "잘 몰라요"를 누르세요. 나중에 안심상속 조회로 확인할 수 있게 목록에 넣어 둘게요.</p><div class="qs">`+Q.map(([k,l])=>`<div class="q"><b>${l}</b><div class="tri">${[['yes','있어요'],['no','없어요'],['unk','잘 몰라요']].map(([v,t])=>`<button data-q="${k}" data-v="${v}" class="${S.a[k]===v?'on':''}">${t}</button>`).join('')}</div></div>`).join('')+'</div>';
@@ -277,7 +282,7 @@ function decide(it){
 function detail(it){return `<ol class="how">${it.how.map(h=>`<li>${h}</li>`).join('')}</ol>${decide(it)}${docChips(it)}${facts(it)}${it.w?`<div class="warn">${it.w}</div>`:''}`}
 function vToday(){
  const p=pending();
- if(!p.length)return `<div class="empty"><h2>기한이 있는 일을 모두 마쳤어요</h2><p class="intro" style="margin-top:8px">긴 시간 애쓰셨어요. 전체 일정에서 다시 확인할 수 있어요.</p></div>`;
+ if(!p.length)return `<div class="empty"><img class="doneimg" src="/img/done.webp" width="1200" height="600" loading="lazy" alt="활짝 열린 창문 너머 아침 햇살, 바람에 날리는 흰 커튼과 창틀 유리병에 꽂힌 흰 국화"><h2>기한이 있는 일을 모두 마쳤어요</h2><p class="intro" style="margin-top:8px">긴 시간 애쓰셨어요. 전체 일정에서 다시 확인할 수 있어요.</p></div>`;
  const it=p[0],d=it.d,s=stOf(it);
  const dLabel=d?(it.due[0]==='c'?'이날부터 가능':'마감일'):'마감 없음';
  const big=d?(it.due[0]==='c'?(diff(d)<=0?'지금':'D-'+diff(d)):dlab(d)):'먼저';
