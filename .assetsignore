@@ -1,0 +1,9 @@
+# 사이트에 올라가면 안 되는 설정·작업 파일
+.assetsignore
+.gitignore
+wrangler.jsonc
+src
+README.md
+node_modules
+.wrangler
+.git
