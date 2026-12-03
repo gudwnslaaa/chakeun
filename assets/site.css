@@ -80,3 +80,7 @@ article li{margin:4px 0}
  .key{grid-template-columns:minmax(0,1fr)}
  .bar nav a{padding:0 10px}
 }
+/* 글 중간 사진 (이미지 창고 img/pool/) */
+.photo{margin:26px 0;padding:0}
+.photo img{display:block;width:100%;height:auto;border-radius:14px;background:var(--soft)}
+.photo figcaption{margin-top:8px;font-size:14px;color:var(--mute);text-align:center}

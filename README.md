@@ -18,3 +18,11 @@
 
 ## 도메인을 연결할 때
 `https://chakeun.gudwnslaaa.workers.dev` 를 새 도메인으로 모두 바꾸기(index.html, guide/, about/privacy, sitemap.xml, robots.txt) + `wrangler.jsonc`에 routes 추가.
+
+## 가이드 글 자동 발행 (월·수·금)
+- 예약 작업이 `docs/GUIDE_WRITING.md` 규칙대로 `docs/guide-topics.md` 의 주제를 위에서부터 1편씩 써서 main 에 올립니다.
+- 목록·푸터·sitemap 은 `tools/guides.json` 을 고친 뒤 `node tools/sync-guides.mjs` 로 자동 갱신합니다.
+
+## 이미지 창고
+- 구글 플로우로 만든 이미지(png·jpg)를 `img/pool/inbox/` 에 올리면 됩니다. GitHub 웹: 저장소 → img → pool → inbox → Add file → Upload files → Commit changes.
+- 다음 발행 때 `tools/prepare-images.py` 가 webp 로 바꿔 `img/pool/` 로 옮기고, 글마다 덜 쓰인 이미지 2장을 골라 넣습니다(`tools/image-pool.json` 에 사용 기록).
