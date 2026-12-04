@@ -290,7 +290,9 @@
    "조회",
    "서류"
   ],
-  "used": [],
+  "used": [
+   "phone-cancel"
+  ],
   "from": "Paper_envelopes_tied_with_string_a8447ad7_2K.png"
  },
  {
@@ -316,7 +318,9 @@
    "통신",
    "펜"
   ],
-  "used": [],
+  "used": [
+   "phone-cancel"
+  ],
   "from": "Smartphone_on_linen_cloth_40847300_2K.png"
  },
  {
