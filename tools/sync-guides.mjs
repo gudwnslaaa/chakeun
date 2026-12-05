@@ -1,9 +1,10 @@
-// 가이드 목록·사이트맵 동기화 스크립트
+// 가이드 목록·관련 글·사이트맵 동기화 스크립트
 // 사용: node tools/sync-guides.mjs
 // tools/guides.json 을 기준으로 다음을 다시 씁니다.
 //  - guide/index.html 의 <ul class="glist"> (고정 글 먼저, 그다음 새 글 최신순)
-//  - 모든 페이지 푸터의 "장례 후 할 일 가이드" 목록과 index.html 의 <ul class="gl">
-//    (고정 글 + 최근 새 글 6편)
+//  - index.html 의 <ul class="gl"> : 많이 찾는 글(top 순서) 6편, '가이드 전체 보기 (N편)' 숫자
+//  - 각 가이드 글 아래 '함께 보면 좋은 글' 3편 (rel 값, 없으면 목록에서 가까운 글)
+//  - 모든 페이지 푸터: 긴 가이드 목록을 없애고 '가이드 전체' 링크 한 줄로
 //  - sitemap.xml 전체
 import fs from 'node:fs';
 import path from 'node:path';
@@ -27,8 +28,24 @@ const fresh = guides.filter(g => !g.pin).map((g, i) => ({ g, i }))
 
 const glist = [...pinned, ...fresh].map(g =>
   `<li><a href="/guide/${g.slug}/"><b>${esc(g.title)}</b><span>${esc(g.sub)}</span></a></li>`).join('\n');
-const short = [...pinned, ...fresh.slice(0, 6)].map(g =>
+const bySlug = Object.fromEntries(guides.map(g => [g.slug, g]));
+const topList = guides.filter(g => g.top).sort((a, b) => a.top - b.top);
+const popular = (topList.length >= 6 ? topList : [...topList, ...guides.filter(g => !g.top)]).slice(0, 6).map(g =>
   `<li><a href="/guide/${g.slug}/">${esc(g.title)}</a></li>`).join('\n');
+function relatedOf(g) {
+  let r = (g.rel || []).filter(s => s !== g.slug && bySlug[s]);
+  if (r.length < 3) {
+    const i = guides.indexOf(g);
+    for (let k = 1; r.length < 3 && k < guides.length; k++) {
+      const c = guides[(i + k) % guides.length].slug;
+      if (c !== g.slug && !r.includes(c)) r.push(c);
+    }
+  }
+  return r.slice(0, 3).map(s => bySlug[s]);
+}
+const relBlock = g => `<!--rel--><nav class="related" aria-label="함께 보면 좋은 글"><h2>함께 보면 좋은 글</h2><ul>` +
+  relatedOf(g).map(r => `<li><a href="/guide/${r.slug}/"><b>${esc(r.title)}</b><span>${esc(r.sub)}</span></a></li>`).join('') +
+  `</ul><a class="allg2" href="/guide/">가이드 전체 보기 (${guides.length}편)</a></nav><!--/rel-->`;
 
 function htmlFiles(dir) {
   const out = [];
@@ -45,8 +62,19 @@ let changed = 0;
 for (const f of htmlFiles(ROOT)) {
   const before = fs.readFileSync(f, 'utf8');
   let h = before;
-  h = h.replace(/(<h2>장례 후 할 일 가이드<\/h2>\s*<ul>)[\s\S]*?(<\/ul>)/, `$1\n${short}\n$2`);
-  h = h.replace(/(<ul class="gl">)[\s\S]*?(<\/ul>)/, `$1\n${short}\n$2`);
+  // 푸터: 긴 목록 제거, '가이드 전체' 링크 보장
+  h = h.replace(/<h2>장례 후 할 일 가이드<\/h2>\s*<ul>[\s\S]*?<\/ul>\s*/, '');
+  if (h.includes('class="sitefoot"') && !h.includes('<a href="/guide/">가이드 전체</a>'))
+    h = h.replace('<p><a href="/about">사이트 소개</a>', '<p><a href="/guide/">가이드 전체</a> · <a href="/about">사이트 소개</a>');
+  // 메인: 많이 찾는 글 6편 + 전체 수
+  h = h.replace(/(<ul class="gl">)[\s\S]*?(<\/ul>)/, `$1\n${popular}\n$2`);
+  h = h.replace(/(<a class="allg" href="\/guide\/">)[^<]*(<\/a>)/, `$1가이드 전체 보기 (${guides.length}편)$2`);
+  // 가이드 글: 관련 글
+  const m = path.relative(ROOT, f).match(/^guide\/([^/]+)\/index\.html$/);
+  if (m && bySlug[m[1]]) {
+    h = h.replace(/\n*<!--rel-->[\s\S]*?<!--\/rel-->/, '');
+    h = h.replace('</article>', '</article>\n' + relBlock(bySlug[m[1]]));
+  }
   h = h.replace(/(<ul class="glist">)[\s\S]*?(<\/ul>)/, `$1\n${glist}\n$2`);
   if (h !== before) { fs.writeFileSync(f, h); changed++; }
 }

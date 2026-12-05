@@ -190,6 +190,15 @@ textarea{width:100%;min-height:150px;margin-top:10px;font:14px/1.5 "Noto Sans KR
 .toast{align-items:center;gap:12px}
 .toast .undo{min-height:36px;padding:0 12px;border-radius:8px;border:1px solid #6b7875;background:transparent;color:var(--gold);font-weight:700;cursor:pointer}
 .linkb{background:none;border:0;padding:6px 0;color:var(--mute);text-decoration:underline;cursor:pointer;font-size:inherit}
+/* slim notes */
+.note p{margin:0 0 6px}
+.note details{margin-top:4px}
+.note summary,.about summary{cursor:pointer;color:var(--mute);min-height:40px;display:flex;align-items:center}
+.note details[open] p{margin-top:6px}
+.seo .allg{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;font-weight:700}
+.about{margin-top:22px;border-top:1px solid var(--line);padding-top:6px}
+.about summary{font-weight:500;color:var(--ink)}
+.about p{color:var(--mute)}
 /* static intro (visible without JS) */
 .seo{background:var(--paper);border-top:1px solid var(--line);padding:34px 0 30px}
 .seo .wrap{max-width:760px}
@@ -220,10 +229,6 @@ textarea{width:100%;min-height:150px;margin-top:10px;font:14px/1.5 "Noto Sans KR
 <div id="printv" aria-hidden="true"></div>
 <section class="seo" aria-labelledby="seo-h"><div class="wrap">
 <h2 id="seo-h">돌아가신 날짜로 장례 후 할 일과 마감일을 정리해 드려요</h2>
-<p>가족을 떠나보낸 뒤에는 사망신고, 재산 조회, 상속 결정, 세금 신고, 명의 정리처럼 기한이 있는 일이 한꺼번에 찾아옵니다. 차근차근은 돌아가신 날짜와 몇 가지 질문에 대한 답으로 이 일들의 마감일을 계산하고, 오늘 먼저 할 일 하나부터 보여 드립니다.</p>
-<p>고인 명의의 집이나 땅, 자동차, 보험, 국민연금이 있었는지, 빚이 있었는지에 따라 해당하는 일만 목록에 남깁니다. 잘 모르는 항목은 "잘 몰라요"로 답하면 안심상속 원스톱서비스로 확인할 수 있게 목록에 넣어 둡니다.</p>
-<p>할 일은 마감순 전체 일정, 한 번에 처리할 수 있는 갈 곳별 묶음, 챙길 서류 목록으로 볼 수 있습니다. 마감일을 휴대폰 캘린더에 넣거나, 형제·가족과 같은 목록을 공유하거나, 한 장짜리 체크리스트로 인쇄할 수도 있습니다.</p>
-<p>입력한 내용은 이용하는 기기에만 저장되고 서버로 보내지 않습니다. 기한과 금액은 정부 기관과 법령 안내를 확인해 정리한 일반 안내이며, 돈이 걸린 결정은 해당 기관이나 전문가에게 꼭 확인하세요.</p>
 <h3>주요 기한 한눈에 보기</h3>
 <ul class="dl2">
 <li><span>사망신고 — 사망 사실을 안 날부터</span><b>1개월</b></li>
@@ -233,39 +238,25 @@ textarea{width:100%;min-height:150px;margin-top:10px;font:14px/1.5 "Noto Sans KR
 <li><span>사망보험금 청구</span><b>3년</b></li>
 <li><span>국민연금 유족연금·사망일시금 청구</span><b>5년</b></li>
 </ul>
-<h3>자세히 알아보기</h3>
+<h3>많이 찾는 가이드</h3>
 <ul class="gl">
 <li><a href="/guide/death-report/">사망신고 기한과 준비물</a></li>
-<li><a href="/guide/safe-inheritance/">안심상속 원스톱서비스 신청 방법</a></li>
 <li><a href="/guide/renounce-inheritance/">상속포기·한정승인 3개월 기한 계산법</a></li>
 <li><a href="/guide/inheritance-tax-deadline/">상속세 신고기한 계산법</a></li>
-<li><a href="/guide/car-inheritance/">자동차 상속 이전등록 기한과 과태료</a></li>
-<li><a href="/guide/insurance-pension/">사망보험금·유족연금 청구 기한</a></li>
+<li><a href="/guide/safe-inheritance/">안심상속 원스톱서비스 신청 방법</a></li>
 <li><a href="/guide/find-bank-accounts/">부모님 사망 후 은행 계좌·예금 찾는 법</a></li>
-<li><a href="/guide/funeral-support/">장례비 지원 제도 정리</a></li>
-<li><a href="/guide/heirs-order/">상속 순위와 상속인 확인하는 법</a></li>
-<li><a href="/guide/belongings/">유품정리, 언제 어떻게 할까</a></li>
-<li><a href="/guide/phone-cancel/">사망자 핸드폰 해지와 명의변경</a></li>
 <li><a href="/guide/death-certificate-copies/">사망진단서 몇 장 받아야 할까</a></li>
 </ul>
+<a class="allg" href="/guide/">가이드 전체 보기 (12편)</a>
+<details class="about"><summary>차근차근은 어떤 곳인가요?</summary>
+<p>가족을 떠나보낸 뒤에는 사망신고, 재산 조회, 상속 결정, 세금 신고, 명의 정리처럼 기한이 있는 일이 한꺼번에 찾아옵니다. 차근차근은 돌아가신 날짜와 몇 가지 질문에 대한 답으로 이 일들의 마감일을 계산하고, 오늘 먼저 할 일 하나부터 보여 드립니다.</p>
+<p>고인 명의의 집이나 땅, 자동차, 보험, 국민연금이 있었는지, 빚이 있었는지에 따라 해당하는 일만 목록에 남깁니다. 잘 모르는 항목은 "잘 몰라요"로 답하면 안심상속 원스톱서비스로 확인할 수 있게 목록에 넣어 둡니다.</p>
+<p>할 일은 마감순 전체 일정, 한 번에 처리할 수 있는 갈 곳별 묶음, 챙길 서류 목록으로 볼 수 있습니다. 마감일을 휴대폰 캘린더에 넣거나, 형제·가족과 같은 목록을 공유하거나, 한 장짜리 체크리스트로 인쇄할 수도 있습니다.</p>
+<p>입력한 내용은 이용하는 기기에만 저장되고 서버로 보내지 않습니다. 기한과 금액은 정부 기관과 법령 안내를 확인해 정리한 일반 안내이며, 돈이 걸린 결정은 해당 기관이나 전문가에게 꼭 확인하세요.</p>
+</details>
 </div></section>
 <footer class="sitefoot"><div class="wrap">
-<h2>장례 후 할 일 가이드</h2>
-<ul>
-<li><a href="/guide/death-report/">사망신고 기한과 준비물</a></li>
-<li><a href="/guide/safe-inheritance/">안심상속 원스톱서비스 신청 방법</a></li>
-<li><a href="/guide/renounce-inheritance/">상속포기·한정승인 3개월 기한 계산법</a></li>
-<li><a href="/guide/inheritance-tax-deadline/">상속세 신고기한 계산법</a></li>
-<li><a href="/guide/car-inheritance/">자동차 상속 이전등록 기한과 과태료</a></li>
-<li><a href="/guide/insurance-pension/">사망보험금·유족연금 청구 기한</a></li>
-<li><a href="/guide/find-bank-accounts/">부모님 사망 후 은행 계좌·예금 찾는 법</a></li>
-<li><a href="/guide/funeral-support/">장례비 지원 제도 정리</a></li>
-<li><a href="/guide/heirs-order/">상속 순위와 상속인 확인하는 법</a></li>
-<li><a href="/guide/belongings/">유품정리, 언제 어떻게 할까</a></li>
-<li><a href="/guide/phone-cancel/">사망자 핸드폰 해지와 명의변경</a></li>
-<li><a href="/guide/death-certificate-copies/">사망진단서 몇 장 받아야 할까</a></li>
-</ul>
-<p><a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a> · 문의 <a href="mailto:gudwnslaaa@naver.com">gudwnslaaa@naver.com</a></p>
+<p><a href="/guide/">가이드 전체</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a> · 문의 <a href="mailto:gudwnslaaa@naver.com">gudwnslaaa@naver.com</a></p>
 <p>일반 안내이며 법률·세무 자문이 아닙니다. 입력한 내용은 이 기기에만 저장돼요.</p>
 </div></footer>
 <script>
@@ -471,7 +462,7 @@ function app(){
  const views={today:vToday,plan:vPlan,places:vPlaces,docs:vDocs};
  $('#app').innerHTML=`<header class="bar"><div class="wrap"><span class="brand">차근차근</span><span class="dn">${S.example?'예시 · ':''}돌아가신 지 ${since+1}일째 · ${fmt(parse(S.date))}</span><div class="tools"><button class="tb" id="bigb" aria-pressed="${!!S.big}">${S.big?'글자 보통':'글자 크게'}</button><button class="tb" id="redo">답 고치기</button></div></div></header>
  <nav class="tabs" aria-label="보기"><div class="wrap">${TABS.map(t=>`<button class="tab ${t[0]===tab?'on':''}" data-tab="${t[0]}" aria-current="${t[0]===tab?'page':'false'}">${t[1]}<small>${t[2]}</small></button>`).join('')}</div></nav>
- <main><div class="wrap">${S.example?`<div class="exbar"><span>지금 보시는 건 <b>예시 화면</b>이에요. 둘러보신 뒤 우리 집 날짜로 시작하세요.</span><button class="cta2" id="mine">내 날짜로 시작하기</button></div>`:''}<div class="view on">${views[tab]()}</div><p class="note">2026년 12월 기준 법령과 정부 기관 안내를 확인해 정리한 일반 안내예요. '안 날부터 ○개월'은 같은 날짜까지, '사망한 달 말일부터 ○개월'은 그 달 말일까지로 계산했어요. 마지막 날이 주말·공휴일이면 대개 다음 날로 늦춰지지만 여유 있게 처리하세요. 돈이 걸린 결정은 가정법원·세무서·전문가에게 꼭 확인하세요. 입력한 내용은 이 기기에만 저장돼요. <button class="linkb" id="wipe">${S.wipe?'한 번 더 누르면 모두 지워져요':'이 기기에 저장된 기록 지우기'}</button></p></div></main>`;
+ <main><div class="wrap">${S.example?`<div class="exbar"><span>지금 보시는 건 <b>예시 화면</b>이에요. 둘러보신 뒤 우리 집 날짜로 시작하세요.</span><button class="cta2" id="mine">내 날짜로 시작하기</button></div>`:''}<div class="view on">${views[tab]()}</div><div class="note"><p>일반 안내예요. 돈이 걸린 결정은 가정법원·세무서·전문가에게 꼭 확인하세요.</p><details><summary>기한 계산 기준과 저장 안내</summary><p>2026년 12월 기준 법령과 정부 기관 안내로 정리했어요. '안 날부터 ○개월'은 같은 날짜까지, '사망한 달 말일부터 ○개월'은 그 달 말일까지로 계산해요. 마지막 날이 주말·공휴일이면 대개 다음 날로 늦춰지지만 여유 있게 처리하세요. 입력한 내용은 이 기기에만 저장돼요.</p><button class="linkb" id="wipe">${S.wipe?'한 번 더 누르면 모두 지워져요':'이 기기에 저장된 기록 지우기'}</button></details></div></div></main>`;
 }
 function draw(){S.ob?app():ob()}
 function shareText(){const p=list().filter(i=>!S.done[i.id]).sort((a,b)=>a.k-b.k);return '[남은 할 일 · 차근차근]\n'+p.map(i=>`- ${i.t}: ${i.d?fmt(i.d)+(i.due[0]==='c'?' 이후':'까지'):'되도록 빨리'}${S.own[i.id]?' (담당 '+S.own[i.id]+')':''}`).join('\n')}

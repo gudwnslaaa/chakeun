@@ -84,3 +84,12 @@ article li{margin:4px 0}
 .photo{margin:26px 0;padding:0}
 .photo img{display:block;width:100%;height:auto;border-radius:14px;background:var(--soft)}
 .photo figcaption{margin-top:8px;font-size:14px;color:var(--mute);text-align:center}
+/* 함께 보면 좋은 글 */
+.related{margin:26px 0 8px}
+.related h2{font-family:"Gowun Batang",serif;font-size:1.25rem;margin:0 0 12px}
+.related ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}
+.related li a{display:block;height:100%;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--paper);text-decoration:none;color:var(--ink)}
+.related li a:hover{border-color:var(--gold)}
+.related b{display:block;font-weight:700;margin-bottom:4px}
+.related span{display:block;font-size:.88rem;color:var(--mute);line-height:1.5}
+.allg2{display:inline-block;margin-top:12px;font-weight:500}

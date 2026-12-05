@@ -37,7 +37,9 @@
 - 스타일 문장: `soft watercolor and gouache illustration on textured hanji paper, muted deep ink-green and warm off-white palette with a single accent of chrysanthemum yellow, calm, quiet, generous empty space, no people, no text, no letters, no logos`
 
 ## 5. 목록 갱신
-- `tools/guides.json` 맨 끝에 `{"slug","title"(목록용 짧은 제목),"sub"(한 줄 요약),"date"(오늘)}` 를 추가합니다(pin 은 넣지 않음).
+- `tools/guides.json` 맨 끝에 `{"slug","title"(목록용 짧은 제목),"sub"(한 줄 요약),"date"(오늘),"rel":[관련 글 slug 3개]}` 를 추가합니다(pin·top 은 넣지 않음). rel 은 읽는 사람이 다음에 궁금해할 글 3편을 기존 글에서 고릅니다.
+- 새 글과 가장 가까운 기존 글 1~2편의 rel 에서 덜 관련된 글 하나를 새 글로 바꿔 넣어도 됩니다(새 글이 다른 글에서도 연결되게).
+- 메인에는 top 이 붙은 6편만, 푸터에는 목록 없이 '가이드 전체' 링크만 나옵니다. 각 글 아래 '함께 보면 좋은 글'은 스크립트가 rel 로 만듭니다.
 - `node tools/sync-guides.mjs` 를 실행하면 가이드 목록, 모든 페이지 푸터, 메인 목록, sitemap.xml 이 자동으로 바뀝니다. 직접 고치지 않습니다.
 - `docs/guide-topics.md` 에서 쓴 주제를 '올린 글'로 옮기고 날짜·주소를 적습니다.
 
