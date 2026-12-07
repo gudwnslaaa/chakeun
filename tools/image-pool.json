@@ -38,7 +38,9 @@
    "세금",
    "돈"
   ],
-  "used": [],
+  "used": [
+   "health-insurance-after-death"
+  ],
   "from": "Calculator,_receipts,_and_pencil…_1d239862_2K.png"
  },
  {
@@ -163,7 +165,9 @@
    "보험",
    "대비"
   ],
-  "used": [],
+  "used": [
+   "health-insurance-after-death"
+  ],
   "from": "Closed_umbrella_near_wall_plant_334326bf_2K.png"
  },
  {

@@ -71,7 +71,7 @@
   "pin": true,
   "rel": [
    "find-bank-accounts",
-   "death-certificate-copies",
+   "health-insurance-after-death",
    "safe-inheritance"
   ]
  },
@@ -145,6 +145,17 @@
    "belongings",
    "renounce-inheritance",
    "death-certificate-copies"
+  ]
+ },
+ {
+  "slug": "health-insurance-after-death",
+  "title": "사망 후 건강보험 정리",
+  "sub": "자격은 사망 다음 날 끝, 보험료는 사망한 달 분까지. 피부양자 가족과 환급금 3년",
+  "date": "2026-12-07",
+  "rel": [
+   "safe-inheritance",
+   "renounce-inheritance",
+   "insurance-pension"
   ]
  }
 ]
