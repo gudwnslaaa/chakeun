@@ -108,7 +108,9 @@
    "부동산",
    "창가"
   ],
-  "used": [],
+  "used": [
+   "inheritance-division-agreement"
+  ],
   "from": "Car_key_and_folded_document_8960674c_2K.png"
  },
  {
@@ -280,7 +282,9 @@
    "신고",
    "책상"
   ],
-  "used": [],
+  "used": [
+   "inheritance-division-agreement"
+  ],
   "from": "Paper_documents_and_fountain_pen_94052f2b_2K.png"
  },
  {
