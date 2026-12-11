@@ -124,7 +124,9 @@
    "부동산",
    "창가"
   ],
-  "used": [],
+  "used": [
+   "inheritance-registration"
+  ],
   "from": "Car_key_and_folded_document_c2237030_2K.png"
  },
  {
@@ -224,7 +226,9 @@
    "빛",
    "절차"
   ],
-  "used": [],
+  "used": [
+   "inheritance-registration"
+  ],
   "from": "Open_door_in_quiet_hallway_f288d4b4_2K.png"
  },
  {

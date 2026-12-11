@@ -166,6 +166,17 @@
   "rel": [
    "heirs-order",
    "renounce-inheritance",
+   "inheritance-registration"
+  ]
+ },
+ {
+  "slug": "inheritance-registration",
+  "title": "상속등기 셀프로 하는 법",
+  "sub": "서류 모으기부터 구청·은행·등기소까지 순서대로, 취득세 6개월과 수수료",
+  "date": "2026-12-11",
+  "rel": [
+   "inheritance-division-agreement",
+   "heirs-order",
    "inheritance-tax-deadline"
   ]
  }
