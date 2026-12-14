@@ -67,7 +67,9 @@
    "기한",
    "국화"
   ],
-  "used": [],
+  "used": [
+   "cremation-reservation"
+  ],
   "from": "Calendar_with_vase_illustration_7f2204f4_2K.png"
  },
  {
@@ -256,7 +258,9 @@
    "저녁",
    "추모"
   ],
-  "used": [],
+  "used": [
+   "cremation-reservation"
+  ],
   "from": "Open_window_with_white_chrysanth…_1966eb74_2K.png"
  },
  {

@@ -97,7 +97,7 @@
   "rel": [
    "death-certificate-copies",
    "death-report",
-   "insurance-pension"
+   "cremation-reservation"
   ]
  },
  {
@@ -178,6 +178,17 @@
    "inheritance-division-agreement",
    "heirs-order",
    "inheritance-tax-deadline"
+  ]
+ },
+ {
+  "slug": "cremation-reservation",
+  "title": "화장장 예약하는 법",
+  "sub": "사망 후 24시간이 지나야 화장. e하늘 예약 순서, 관내·관외 요금 기준, 당일 원본 서류",
+  "date": "2026-12-14",
+  "rel": [
+   "death-certificate-copies",
+   "funeral-support",
+   "death-report"
   ]
  }
 ]
