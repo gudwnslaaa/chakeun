@@ -190,5 +190,16 @@
    "funeral-support",
    "death-report"
   ]
+ },
+ {
+  "slug": "limited-acceptance-procedure",
+  "title": "한정승인 절차 5단계",
+  "sub": "3개월 안에 신고, 5일 안에 공고, 2개월 이상 채권 신고 기간, 비율대로 갚는 청산",
+  "date": "2026-12-16",
+  "rel": [
+   "renounce-inheritance",
+   "safe-inheritance",
+   "heirs-order"
+  ]
  }
 ]

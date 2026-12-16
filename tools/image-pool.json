@@ -54,7 +54,9 @@
    "세금",
    "돈"
   ],
-  "used": [],
+  "used": [
+   "limited-acceptance-procedure"
+  ],
   "from": "Calculator_and_receipts_on_desk_24157275_2K.png"
  },
  {
@@ -376,7 +378,9 @@
    "기한",
    "국화"
   ],
-  "used": [],
+  "used": [
+   "limited-acceptance-procedure"
+  ],
   "from": "Tear-off_calendar_and_vase_6501b5c9_2K.png"
  },
  {
