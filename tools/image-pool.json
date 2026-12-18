@@ -188,7 +188,9 @@
    "새벽",
    "앞으로"
   ],
-  "used": [],
+  "used": [
+   "renounce-next-heirs"
+  ],
   "from": "Country_path_leading_to_dawn_74f5f87d_2K.png"
  },
  {
@@ -216,7 +218,9 @@
    "빛",
    "절차"
   ],
-  "used": [],
+  "used": [
+   "renounce-next-heirs"
+  ],
   "from": "Open_door_in_quiet_hallway_1240d9a2_2K.png"
  },
  {

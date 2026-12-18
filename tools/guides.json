@@ -198,8 +198,19 @@
   "date": "2026-12-16",
   "rel": [
    "renounce-inheritance",
-   "safe-inheritance",
+   "renounce-next-heirs",
    "heirs-order"
+  ]
+ },
+ {
+  "slug": "renounce-next-heirs",
+  "title": "상속포기 후순위, 빚은 누구에게 가나",
+  "sub": "자녀만 포기하면 배우자 단독, 모두 포기하면 손자녀로. 4촌까지 이어지는 순서와 다음 순위의 3개월",
+  "date": "2026-12-18",
+  "rel": [
+   "heirs-order",
+   "renounce-inheritance",
+   "limited-acceptance-procedure"
   ]
  }
 ]
