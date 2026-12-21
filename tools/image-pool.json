@@ -98,7 +98,9 @@
    "열쇠",
    "창가"
   ],
-  "used": [],
+  "used": [
+   "special-representative-minor"
+  ],
   "from": "Car_key_and_folded_document_1098ae18_2K.png"
  },
  {
@@ -369,7 +371,9 @@
    "연금",
    "희망"
   ],
-  "used": [],
+  "used": [
+   "special-representative-minor"
+  ],
   "from": "Sprout_growing_in_ceramic_jar_8bf815a5_2K.png"
  },
  {
