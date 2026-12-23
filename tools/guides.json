@@ -45,7 +45,7 @@
   "date": "2026-12-03",
   "pin": true,
   "rel": [
-   "car-inheritance",
+   "inheritance-tax-deduction",
    "safe-inheritance",
    "heirs-order"
   ],
@@ -222,6 +222,17 @@
    "inheritance-division-agreement",
    "heirs-order",
    "renounce-inheritance"
+  ]
+ },
+ {
+  "slug": "inheritance-tax-deduction",
+  "title": "상속세 면제 한도, 일괄공제와 배우자공제",
+  "sub": "자녀만이면 5억, 배우자와 자녀면 최소 10억, 배우자만이면 최소 7억. 배우자공제 최대 30억과 금융재산·동거주택 공제",
+  "date": "2026-12-23",
+  "rel": [
+   "inheritance-tax-deadline",
+   "inheritance-division-agreement",
+   "heirs-order"
   ]
  }
 ]

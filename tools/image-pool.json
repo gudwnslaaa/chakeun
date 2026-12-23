@@ -10,7 +10,9 @@
    "국화",
    "책상"
   ],
-  "used": [],
+  "used": [
+   "inheritance-tax-deduction"
+  ],
   "from": "Barley_tea_on_wooden_table_44186627_2K.png"
  },
  {
@@ -39,7 +41,8 @@
    "돈"
   ],
   "used": [
-   "health-insurance-after-death"
+   "health-insurance-after-death",
+   "inheritance-tax-deduction"
   ],
   "from": "Calculator,_receipts,_and_pencil…_1d239862_2K.png"
  },
