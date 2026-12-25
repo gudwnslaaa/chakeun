@@ -234,5 +234,16 @@
    "inheritance-division-agreement",
    "heirs-order"
   ]
+ },
+ {
+  "slug": "deceased-income-tax",
+  "title": "사망자 종합소득세 신고기한",
+  "sub": "돌아가신 해 1월 1일부터 사망일까지의 소득, 상속인이 사망한 달 말일부터 6개월 안에, 상속받은 재산 한도에서",
+  "date": "2026-12-25",
+  "rel": [
+   "inheritance-tax-deadline",
+   "renounce-inheritance",
+   "heirs-order"
+  ]
  }
 ]

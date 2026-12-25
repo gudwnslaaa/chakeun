@@ -26,7 +26,9 @@
    "국화",
    "책상"
   ],
-  "used": [],
+  "used": [
+   "deceased-income-tax"
+  ],
   "from": "Barley_tea_on_wooden_table_deb825dd_2K.png"
  },
  {
@@ -58,7 +60,8 @@
    "돈"
   ],
   "used": [
-   "limited-acceptance-procedure"
+   "limited-acceptance-procedure",
+   "deceased-income-tax"
   ],
   "from": "Calculator_and_receipts_on_desk_24157275_2K.png"
  },
