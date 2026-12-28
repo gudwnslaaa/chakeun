@@ -186,7 +186,7 @@
   "sub": "사망 후 24시간이 지나야 화장. e하늘 예약 순서, 관내·관외 요금 기준, 당일 원본 서류",
   "date": "2026-12-14",
   "rel": [
-   "death-certificate-copies",
+   "enshrinement-natural-burial",
    "funeral-support",
    "death-report"
   ]
@@ -244,6 +244,17 @@
    "inheritance-tax-deadline",
    "renounce-inheritance",
    "heirs-order"
+  ]
+ },
+ {
+  "slug": "enshrinement-natural-burial",
+  "title": "봉안당·자연장·수목장 차이",
+  "sub": "유골함을 모시는 봉안, 골분을 묻는 자연장, 뿌리는 산분장. 다시 옮길 수 있는지와 개인자연장지 30일 신고",
+  "date": "2026-12-28",
+  "rel": [
+   "cremation-reservation",
+   "funeral-support",
+   "death-report"
   ]
  }
 ]

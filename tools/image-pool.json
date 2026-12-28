@@ -335,7 +335,9 @@
    "새벽",
    "앞으로"
   ],
-  "used": [],
+  "used": [
+   "enshrinement-natural-burial"
+  ],
   "from": "Path_leading_toward_dawn_sky_b536d8ed_2K.png"
  },
  {
@@ -420,7 +422,9 @@
    "여백",
    "추모"
   ],
-  "used": [],
+  "used": [
+   "enshrinement-natural-burial"
+  ],
   "from": "Watercolor_and_gouache_illustration_3959b454_2K.png"
  },
  {
