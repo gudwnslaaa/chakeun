@@ -168,7 +168,9 @@
    "추모",
    "책상"
   ],
-  "used": [],
+  "used": [
+   "obituary-text-smishing"
+  ],
   "from": "Chrysanthemum_lying_on_notebook_4f3be609_2K.png"
  },
  {
@@ -365,7 +367,9 @@
    "통신",
    "펜"
   ],
-  "used": [],
+  "used": [
+   "obituary-text-smishing"
+  ],
   "from": "Smartphone_resting_on_linen_cloth_073ea9ad_2K.png"
  },
  {
