@@ -84,7 +84,7 @@
   "rel": [
    "safe-inheritance",
    "renounce-inheritance",
-   "belongings"
+   "card-loan-autopay"
   ],
   "top": 5
  },
@@ -266,6 +266,17 @@
    "phone-cancel",
    "death-report",
    "find-bank-accounts"
+  ]
+ },
+ {
+  "slug": "card-loan-autopay",
+  "title": "사망자 카드 해지와 대출·자동이체 정리",
+  "sub": "사망신고 다음 날 고인 거래가 멈춥니다. 자동이체 옮기기, 카드대금·대출·보증 조회, 갚기 전 상속 결정 순서",
+  "date": "2027-01-01",
+  "rel": [
+   "find-bank-accounts",
+   "renounce-inheritance",
+   "phone-cancel"
   ]
  }
 ]

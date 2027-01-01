@@ -323,7 +323,8 @@
    "서류"
   ],
   "used": [
-   "phone-cancel"
+   "phone-cancel",
+   "card-loan-autopay"
   ],
   "from": "Paper_envelopes_tied_with_string_a8447ad7_2K.png"
  },
@@ -413,7 +414,9 @@
    "보험",
    "대비"
   ],
-  "used": [],
+  "used": [
+   "card-loan-autopay"
+  ],
   "from": "Umbrella_leaning_against_wall_1d241fe6_2K.png"
  },
  {
